@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-31T05:00:33.168229+00:00",
-  "rainwater_tank_level": 81.4,
+  "scraped_at": "2026-12-31T05:30:46.026520+00:00",
+  "rainwater_tank_level": 81.5,
   "rainwater_tank_temp": 8.9,
-  "rainwater_tank_last_update": "31 December 2026 04:49",
+  "rainwater_tank_last_update": "31 December 2026 05:18",
   "header_tank_level": 84.0,
-  "header_tank_last_update": "31 December 2026 04:19"
+  "header_tank_last_update": "31 December 2026 05:03"
 }
